@@ -132,6 +132,7 @@ import { UAni } from './implementations/UAni/main';
 import { AniTube } from './implementations/AniTube/main';
 import { Otakudesu } from './implementations/Otakudesu/main';
 import { MangaOni } from './implementations/MangaOni/main';
+import { Manhwa18 } from './implementations/Manhwa18/main';
 
 export const pages: { [key: string]: PageInterface } = {
   animeav1,
@@ -266,4 +267,5 @@ export const pages: { [key: string]: PageInterface } = {
   AniTube,
   Otakudesu,
   MangaOni,
+  Manhwa18,
 };
