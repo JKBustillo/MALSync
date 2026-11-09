@@ -102,6 +102,10 @@ import { templeScan } from './implementations/TempleScan/main';
 import { ElfToon } from './implementations/ElfToon/main';
 import { TeamShadowi } from './implementations/TeamShadowi/main';
 import { TopManhua } from './implementations/TopManhua/main';
+import { MangaOni } from './implementations/MangaOni/main';
+import { Manhwa18 } from './implementations/Manhwa18/main';
+import { LectorXD } from './implementations/LectorXD/main';
+import { PlotNoFansub } from './implementations/PlotNoFansub/main';
 import { DMMTV } from './implementations/DMMTV/main';
 import { Tsukuyomi } from './implementations/Tsukuyomi/main';
 import { HijalaScans } from './implementations/HijalaScans/main';
@@ -131,9 +135,6 @@ import { FindAnime } from './implementations/FindAnime/main';
 import { UAni } from './implementations/UAni/main';
 import { AniTube } from './implementations/AniTube/main';
 import { Otakudesu } from './implementations/Otakudesu/main';
-import { MangaOni } from './implementations/MangaOni/main';
-import { Manhwa18 } from './implementations/Manhwa18/main';
-import { PlotNoFansub } from './implementations/PlotNoFansub/main';
 
 export const pages: { [key: string]: PageInterface } = {
   animeav1,
@@ -238,6 +239,10 @@ export const pages: { [key: string]: PageInterface } = {
   templeScan,
   ElfToon,
   TeamShadowi,
+  MangaOni,
+  Manhwa18,
+  LectorXD,
+  PlotNoFansub,
   DMMTV,
   Tsukuyomi,
   HijalaScans,
@@ -267,7 +272,4 @@ export const pages: { [key: string]: PageInterface } = {
   UAni,
   AniTube,
   Otakudesu,
-  MangaOni,
-  Manhwa18,
-  PlotNoFansub,
 };
