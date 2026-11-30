@@ -3,27 +3,27 @@
   "url": "https://mangafire.to/",
   "testCases": [
     {
-      "url": "https://mangafire.to/manga/solo-leveling.52x0",
+      "url": "https://mangafire.to/title/52x0-solo-leveling",
       "expected": {
         "sync": false,
         "title": "Solo Leveling",
-        "identifier": "leveling.52x0",
+        "identifier": "52x0",
+        "image": "https://s.mfcdn.nl/images/poster/0/61/061aa5ac7055ef667c666aaba85a674c.webp",
         "uiSelector": true,
         "epList": {
-          "4": "https://mangafire.to/read/solo-leveling.52x0/en/chapter-4",
-          "169": "https://mangafire.to/read/solo-leveling.52x0/en/chapter-169"
+          "191": "https://mangafire.to/title/52x0-solo-leveling/chapter/dmm1drv"
         }
       }
     },
     {
-      "url": "https://mangafire.to/read/solo-leveling.52x0/en/chapter-168",
+      "url": "https://mangafire.to/title/52x0-solo-leveling/chapter/dmm1drv",
       "expected": {
         "sync": true,
         "title": "Solo Leveling",
-        "identifier": "leveling.52x0",
-        "overviewUrl": "https://mangafire.to/manga/solo-leveling.52x0",
-        "nextEpUrl": "https://mangafire.to/read/solo-leveling.52x0/en/chapter-169",
-        "episode": 168,
+        "identifier": "52x0",
+        "overviewUrl": "https://mangafire.to/title/52x0-solo-leveling",
+        "nextEpUrl": "https://mangafire.to/title/52x0-solo-leveling/chapter/43p3oj",
+        "episode": 191,
         "uiSelector": false
       }
     }

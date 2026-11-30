@@ -52,9 +52,13 @@ export const MangaFire: PageInterface = {
     readerConfig: [
       {
         current: $c =>
-          $c.querySelector('.reader-progress').getAttribute('aria-valuenow').number().run(),
-        total: $c =>
-          $c.querySelector('.reader-progress').getAttribute('aria-valuemax').number().run(),
+          $c
+            .querySelectorAll(
+              '.reader-progress__segment--read, .reader-progress__segment--active:not(.reader-progress__segment--read)',
+            )
+            .length()
+            .run(),
+        total: $c => $c.querySelectorAll('.reader-progress__segment').length().run(),
       },
     ],
   },
@@ -69,10 +73,10 @@ export const MangaFire: PageInterface = {
       return $c.this('sync.getIdentifier').run();
     },
     getImage($c) {
-      return $c.querySelector('.title-detail__poster img').getAttribute('src').ifNotReturn().run();
+      return $c.querySelector('.hero__poster img').getAttribute('src').ifNotReturn().run();
     },
     uiInjection($c) {
-      return $c.querySelector('.title-detail__title').uiAfter().run();
+      return $c.querySelector('.hero__title').uiAfter().run();
     },
     getMalUrl($c) {
       return $c.provider().this('sync.getMalUrl').run();
@@ -80,13 +84,13 @@ export const MangaFire: PageInterface = {
   },
   list: {
     elementsSelector($c) {
-      return $c.querySelectorAll('.title-detail__chapters .title-detail__row').run();
+      return $c.querySelectorAll('.chapters__list .chapter').run();
     },
     elementUrl($c) {
-      return $c.find('a').getAttribute('href').ifNotReturn().urlAbsolute().run();
+      return $c.find('.chapter__num').getAttribute('href').ifNotReturn().urlAbsolute().run();
     },
     elementEp($c) {
-      return $c.find('.title-detail__row-num').text().regex('(\\d+)', 1).number().run();
+      return $c.find('.chapter__label').text().regex('(\\d+)', 1).number().run();
     },
   },
   lifecycle: {
@@ -106,7 +110,7 @@ export const MangaFire: PageInterface = {
     listChange($c) {
       return $c
         .detectChanges(
-          $c.querySelector('.list-menu .dropdown').ifNotReturn().text().run(),
+          $c.querySelector('.chapters__list').ifNotReturn().text().run(),
           $c.trigger().run(),
         )
         .run();
