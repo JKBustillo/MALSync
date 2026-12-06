@@ -1,0 +1,30 @@
+{
+  "title": "MangaDass",
+  "url": "https://mangadass.com",
+  "testCases": [
+    {
+      "url": "https://mangadass.com/manga/secret-class",
+      "expected": {
+        "sync": false,
+        "title": "Secret Class",
+        "identifier": "secret-class",
+        "image": "https://mangadass.com/webtoon/secret-class-89.jpg",
+        "uiSelector": true,
+        "epList": {
+          "1": "https://mangadass.com/manga/secret-class/chapter-1",
+          "325": "https://mangadass.com/manga/secret-class/chapter-325"
+        }
+      }
+    },
+    {
+      "url": "https://mangadass.com/manga/secret-class/chapter-324-5",
+      "expected": {
+        "sync": true,
+        "title": "Secret Class",
+        "identifier": "secret-class",
+        "episode": 324,
+        "overviewUrl": "https://mangadass.com/manga/secret-class"
+      }
+    }
+  ]
+}
