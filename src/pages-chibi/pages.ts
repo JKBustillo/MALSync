@@ -105,6 +105,7 @@ import { TopManhua } from './implementations/TopManhua/main';
 import { MangaOni } from './implementations/MangaOni/main';
 import { Manhwa18 } from './implementations/Manhwa18/main';
 import { LectorXD } from './implementations/LectorXD/main';
+import { MangaDass } from './implementations/MangaDass/main';
 import { PlotNoFansub } from './implementations/PlotNoFansub/main';
 import { DMMTV } from './implementations/DMMTV/main';
 import { Tsukuyomi } from './implementations/Tsukuyomi/main';
@@ -242,6 +243,7 @@ export const pages: { [key: string]: PageInterface } = {
   MangaOni,
   Manhwa18,
   LectorXD,
+  MangaDass,
   PlotNoFansub,
   DMMTV,
   Tsukuyomi,
