@@ -1408,7 +1408,7 @@
     <td>:x:</td>
     <td>:x:</td>
   </tr><tr>
-    <td><a href="https://zonatmo.com"><img src="https://favicon.malsync.moe/?domain=https://zonatmo.com"> tmofans</a></td>
+    <td><a href="https://zonatmo.org"><img src="https://favicon.malsync.moe/?domain=https://zonatmo.org"> tmofans</a></td>
     <td>Spanish</td>
     <td>:heavy_check_mark:</td>
     <td>:x:</td>

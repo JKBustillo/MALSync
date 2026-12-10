@@ -419,7 +419,7 @@ Makes it possible to use your MyAnimeList/Anilist/Kitsu/Simkl/Shikimori/MangaBak
                 <td></td>
               </tr><tr>
                 <td></td>
-                <td><a href="https://zonatmo.com"><img src="https://favicon.malsync.moe/?domain=https://zonatmo.com"> tmofans</a></td>
+                <td><a href="https://zonatmo.org"><img src="https://favicon.malsync.moe/?domain=https://zonatmo.org"> tmofans</a></td>
                 <td></td>
               </tr><tr>
                 <td></td>
