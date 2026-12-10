@@ -1,27 +1,29 @@
 {
   "title": "tmofans",
-  "url": "https://zonatmo.com/",
+  "url": "https://zonatmo.org/",
   "testCases": [
     {
-      "url": "https://zonatmo.com/library/manga/2992/one-piece-digital-colored-comics",
+      "url": "https://zonatmo.org/library/manga/7772/jagaaaaaan",
       "expected": {
         "sync": false,
-        "title": "ONE PIECE Full Color",
-        "identifier": "one-piece-digital-colored-comics",
+        "title": "Jagaaaaaan",
+        "identifier": "jagaaaaaan",
         "uiSelector": true,
         "epList": {
-          "1051": "https://zonatmo.com/view_uploads/1557023"
+          "1": "https://zonatmo.org/view_uploads/469057",
+          "162": "https://zonatmo.org/view_uploads/284666"
         }
       }
     },
     {
-      "url": "https://zonatmo.com/viewer/1a75a74709e4aeab2791ca782d32d51c/paginated",
+      "url": "https://zonatmo.org/view_uploads/284666",
       "expected": {
         "sync": true,
-        "title": "¿Qué pasaría si decido ayudar a dos hermanas que odian a los hombres?",
-        "identifier": "otokogirainabijinshimaiwonamaemotsugezunitasuketaraittaidounaru",
-        "episode": 3,
-        "overviewUrl": "https://zonatmo.com/library/manga/78082/otokogirainabijinshimaiwonamaemotsugezunitasuketaraittaidounaru",
+        "title": "Jagaaaaaan",
+        "identifier": "jagaaaaaan",
+        "episode": 162,
+        "nextEpUrl": "https://zonatmo.org/view_uploads/284667",
+        "overviewUrl": "https://zonatmo.org/library/manga/7772/jagaaaaaan",
         "uiSelector": false
       }
     }

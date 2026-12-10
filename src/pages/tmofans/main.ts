@@ -2,40 +2,37 @@ import { pageInterface } from '../pageInterface';
 
 export const tmofans: pageInterface = {
   name: 'tmofans',
-  domain: [
-    'https://zonatmo.com',
-    'https://visortmo.com',
-    'https://lectortmo.com',
-    'https://tmofans.com',
-  ],
+  domain: 'https://zonatmo.org',
   languages: ['Spanish'],
   type: 'manga',
   isSyncPage(url) {
-    return Boolean(j.$('.viewer-container').length);
+    return Boolean(j.$('#chapterSelect').length);
   },
   isOverviewPage(url) {
-    return Boolean(utils.urlPart(url, 3) === 'library' && utils.urlPart(url, 4));
+    return Boolean(utils.urlPart(url, 3) === 'library' && utils.urlPart(url, 6));
   },
   sync: {
     getTitle(url) {
-      return j.$('h1').first().text().trim();
+      return j.$('.reader-header-inner .btn-rh').first().text().trim();
     },
     getIdentifier(url) {
       return tmofans.overview!.getIdentifier(tmofans.sync.getOverviewUrl(url));
     },
     getOverviewUrl(url) {
-      const path = j.$('.nav-link[href*="library"]').last().attr('href');
-
+      const path = j.$('.reader-header-inner .btn-rh').first().attr('href');
       return path ? utils.absoluteLink(path, tmofans.domain) : '';
     },
     getEpisode(url) {
-      const episodePart = utils.getBaseText($('#app h2').first()).trim();
-      return chapter(episodePart);
+      return chapter(j.$('#chapterSelect option:selected').text());
+    },
+    nextEpUrl(url) {
+      const next = j.$('#chapterSelect option:selected').next('option').attr('value');
+      return next ? utils.absoluteLink(next, tmofans.domain) : '';
     },
   },
   overview: {
     getTitle(url) {
-      return utils.getBaseText($('.element-title').first()).trim();
+      return j.$('h1.zt-hd__title').first().text().trim();
     },
     getIdentifier(url) {
       return utils.urlPart(url, 6) || '';
@@ -46,15 +43,14 @@ export const tmofans: pageInterface = {
     list: {
       offsetHandler: false,
       elementsSelector() {
-        return j.$('#chapters .upload-link');
+        return j.$('.element-chapters .upload-link');
       },
       elementUrl(selector) {
-        const link = selector.find('.chapter-list-element .fa-play').first().parent().attr('href');
+        const link = selector.find('.chapter-detail a[href*="view_uploads"]').first().attr('href');
         return link ? utils.absoluteLink(link, tmofans.domain) : '';
       },
       elementEp(selector) {
-        const text = selector.find('.btn-collapse').first().text();
-        return chapter(text);
+        return Number(selector.attr('data-chapter-number'));
       },
     },
   },
@@ -68,12 +64,7 @@ export const tmofans: pageInterface = {
   },
 };
 
-function chapter(episodePart: string): number {
-  if (episodePart.length) {
-    const temp = episodePart.match(/Capítulo *\d*/gim);
-    if (temp !== null) {
-      return Number(temp[0].replace(/\D+/g, ''));
-    }
-  }
-  return NaN;
+function chapter(text: string): number {
+  const match = text.match(/Cap(?:[íi]tulo|\.)?\s*(\d+)/i);
+  return match ? Number(match[1]) : NaN;
 }
