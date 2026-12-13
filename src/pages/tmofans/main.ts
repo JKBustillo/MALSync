@@ -29,6 +29,22 @@ export const tmofans: pageInterface = {
       const next = j.$('#chapterSelect option:selected').next('option').attr('value');
       return next ? utils.absoluteLink(next, tmofans.domain) : '';
     },
+    readerConfig: [
+      {
+        current: {
+          mode: 'text',
+          selector: '#page-counter',
+          regex: '(\\d+) /',
+          group: 1,
+        },
+        total: {
+          mode: 'text',
+          selector: '#page-counter',
+          regex: '/ (\\d+)',
+          group: 1,
+        },
+      },
+    ],
   },
   overview: {
     getTitle(url) {
