@@ -8,9 +8,10 @@
         "sync": false,
         "title": "Tonari no Nobukuni-san wa Ore no Koto ga Sukina Ki ga Suru",
         "identifier": "tonari-no-nobukuni-san-wa-ore-no-koto-ga-sukina-ki-ga-suru",
+        "image": "https://oni.ntr-files.online/public/archivos/mangas/tonari-no-nobukuni-san-wa-ore-no-koto-ga-sukina-ki-ga-suru/cover.jpg?1618661566",
         "uiSelector": true,
         "epList": {
-          "60": "https://manga-oni.com/lector/tonari-no-nobukuni-san-wa-ore-no-koto-ga-sukina-ki-ga-suru/210845/",
+          "1": "https://manga-oni.com/lector/tonari-no-nobukuni-san-wa-ore-no-koto-ga-sukina-ki-ga-suru/210845/",
           "69": "https://manga-oni.com/lector/tonari-no-nobukuni-san-wa-ore-no-koto-ga-sukina-ki-ga-suru/762117/"
         }
       }
@@ -21,6 +22,7 @@
         "sync": false,
         "title": "Accidentally Heavenly Match",
         "identifier": "accidentally-heavenly-match",
+        "image": "https://oni.ntr-files.online/public/archivos/mangas/accidentally-heavenly-match/cover.jpg?1675694533",
         "uiSelector": true
       }
     },
@@ -31,7 +33,7 @@
         "title": "Tonari no Nobukuni-san wa Ore no Koto ga Sukina Ki ga Suru",
         "identifier": "tonari-no-nobukuni-san-wa-ore-no-koto-ga-sukina-ki-ga-suru",
         "overviewUrl": "https://manga-oni.com/manga/tonari-no-nobukuni-san-wa-ore-no-koto-ga-sukina-ki-ga-suru/",
-        "episode": 60,
+        "episode": 1,
         "uiSelector": false
       }
     }
